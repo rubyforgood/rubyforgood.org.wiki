@@ -34,7 +34,7 @@ We built our site utilizing many tools. The following is an outline of what tech
 - [imagesLoaded](https://github.com/desandro/imagesloaded) (v4.1.4): Detects when images have been loaded. No longer maintained.
 - [Waypoints](https://github.com/imakewebthings/waypoints) (v2.0.3): Triggers a function when you scroll to an element. No longer maintained. _Alternatives:_
   - [ScrollMagic](https://github.com/janpaepke/ScrollMagic): The javascript library for magical scroll interactions.
-- [Counter-Up2](https://github.com/bfintal/Counter-Up2) (v1.0.x): A lightweight module that counts up to a targeted number when the number becomes visible. Alternatives:
+- [Counter-Up2](https://github.com/bfintal/Counter-Up2) (v1.0.x): A lightweight module that counts up to a targeted number when the number becomes visible. _Alternatives:_
   - [countUp.js](https://github.com/inorganik/countUp.js/): Animates a numerical value by counting to it.
 - [Owl Carousel](https://github.com/OwlCarousel2/OwlCarousel2) (v2.3.4): Deprecated. _Alternatives:_
   - [Splide](https://github.com/Splidejs/splide): A lightweight, powerful and flexible slider and carousel, written in pure JavaScript without any dependencies.
