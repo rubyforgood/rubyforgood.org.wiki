@@ -1,5 +1,40 @@
 We built our site utilizing many tools. The following is an outline of what technologies we are currently using, why, and any others that we're looking into in order to update the site.
 
+# Jekyll
+
+Jekyll is the static site generator that we're using to build our site. It allows for easy hosting via GitHub Pages and it's written in Ruby—what more could you ask for!?
+
+Here are some links that will help you get started with Jekyll:
+
+- [Jekyll Homepage](https://jekyllrb.com/): Jekyll is written in [Ruby](https://jekyllrb.com/docs/ruby-101/). It takes Markdown, Liquid, HTML, & CSS and transforms it into static web pages ready for deployment.
+- [Documentation](https://jekyllrb.com/docs/): Quickstart on how to spin up a basic Jekyll site.
+- [Jekyll Talk](https://talk.jekyllrb.com/): If you can’t find what you’re looking for in the docs, this is the next best place to look. Utilize their search functionality located in their navbar.
+- [Installation Guide](https://jekyllrb.com/docs/installation/): Make sure you check all requirements before beginning installation.
+- [Step by Step Tutorial](https://jekyllrb.com/docs/step-by-step/01-setup/): This is a good, comprehensive guide that takes you through building out a simple site.
+
+## YAML
+
+[YAML](https://yaml.org/) Ain’t Markup Language – what a fun acronym! This is what Jekyll’s front matter, data, and collections are written in.
+
+# Liquid
+
+Jekyll uses the Liquid templating language to process templates.
+
+- [Liquid Homepage](https://shopify.github.io/liquid/): Liquid was created by Shopify and written in Ruby.
+- [Documentation](https://rubydoc.info/gems/liquid): Ruby gems documentation.
+- GitHub Wiki: [Liquid for Programmers](https://github.com/Shopify/liquid/wiki/Liquid-for-Programmers) and [Liquid for Designers](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers)
+
+# GitHub Pages
+
+The site is being hosted on GitHub through GitHub Pages.
+
+- [Setting up a GitHub Pages site with Jekyll](https://docs.github.com/en/github/working-with-github-pages/setting-up-a-github-pages-site-with-jekyll): This is GitHub’s documentation on everything we need to know about hosting a Jekyll site via GitHub Pages.
+
+## Kramdown & Markdown
+
+- [Kramdown Homepage](https://kramdown.gettalong.org/index.html): Kramdown is the Markdown converter that GitHub Pages relies on when hosting a Jekyll site.
+- GitHub Flavored Markdown: Here’s a [GFM Spec guide](https://github.github.com/gfm/) and a simpler [cheatsheet](https://guides.github.com/pdfs/markdown-cheatsheet-online.pdf).
+
 # Third-party Plugins
 
 ## CSS
