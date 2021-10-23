@@ -81,4 +81,8 @@ The site is being hosted on GitHub through GitHub Pages.
 - [Simple Jekyll Search](https://github.com/christian-fei/Simple-Jekyll-Search) (v1.7.2)
 - [WOW](https://github.com/matthieua/WOW) (v1.1.3): Reveals CSS animation as you scroll down a page. No longer maintained.
 <!-- - [scrollUp](https://markgoodyear.com/labs/scrollup/) (v2.4.1): Scroll to top button. No longer maintained. -->
-
+- [ESLint](https://eslint.org/): Find and fix problems in your JavaScript code. We used the [`eslint-plugin-unicorn`](https://github.com/sindresorhus/eslint-plugin-unicorn) and [`eslint-plugin-prettier`](https://github.com/prettier/eslint-plugin-prettier) config extensions. It specifies a few ignorefiles in the `package.json` file.
+- [Stylelint](https://stylelint.io/): A mighty, modern linter that helps you avoid errors and enforce conventions in your styles. We used the [`stylelint-config-sass-guidelines`](https://github.com/bjankord/stylelint-config-sass-guidelines) (based on the [Sass Guidelines styleguide](https://sass-guidelin.es/)) and [`stylelint-config-prettier`](https://github.com/prettier/stylelint-config-prettier) config extensions.
+- [Prettier](https://prettier.io/): An opinionated code formatter. Prettier is run after ESLint and Stylelint. It has an ignorefile specified at `.prettierignore`.
+- [Husky](https://typicode.github.io/husky/#/): Modern native git hooks made easy. We can use it to lint your commit messages, run tests, lint code, etc... when you commit or push. Husky supports all Git hooks. Read this blog post about [why husky has dropped conventional JS config](https://blog.typicode.com/husky-git-hooks-javascript-config/) to learn more about how it works under the hood.
+- [lint-staged](https://github.com/okonet/lint-staged): Run linters on git staged files. We use this in conjunction with Husky to let it know which files to lint.
