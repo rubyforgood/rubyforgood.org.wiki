@@ -4,6 +4,7 @@ Here you can find more info about the website and our plans for it going forward
 
 ## Table of Contents
 
+[Site Architecture](https://github.com/rubyforgood/rubyforgood.org/wiki/Site-Architecture)<br />
 [Build Tools](https://github.com/rubyforgood/rubyforgood.org/wiki/Build-Tools)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;[Jekyll](https://github.com/rubyforgood/rubyforgood.org/wiki/Build-Tools#jekyll)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[YAML](https://github.com/rubyforgood/rubyforgood.org/wiki/Build-Tools#yaml)<br />
